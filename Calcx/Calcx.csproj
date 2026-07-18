@@ -1,0 +1,35 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<OutputType>WinExe</OutputType>
+		<TargetFramework>net10.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<PublishAot>true</PublishAot>
+		<InvariantGlobalization>true</InvariantGlobalization>
+		<ApplicationIcon>calc.ico</ApplicationIcon>
+		<Title>超级计算器</Title>
+		<Authors>wenlin</Authors>
+		<Version>3.0</Version>
+	</PropertyGroup>
+
+	<ItemGroup>
+	  <None Remove="calc.ico" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <EmbeddedResource Include="calc.ico">
+	    <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+	  </EmbeddedResource>
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Aprillz.MewUI.Windows" Version="0.19.1" />
+		<PackageReference Include="Jint" Version="4.13.0" />
+		<PackageReference Include="MewUI.Generator" Version="2.0.1">
+		  <PrivateAssets>all</PrivateAssets>
+		  <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+		</PackageReference>
+	</ItemGroup>
+
+</Project>
